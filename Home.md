@@ -1,6 +1,6 @@
 Frames for iOS tokenises consumer data for use within [Checkout.com](https://www.checkout.com)'s payment infrastructure. We abstract away the complexity of taking payments, building payment UIs, and handling sensitive data.
 
-- [Integration](#Integration): _a guide for consuming our SDK in your iOS app_
+- [Integration](https://github.com/checkout/frames-ios/wiki/Integration): _a guide for consuming our SDK in your iOS app_
 
 - [Demo projects](#Demo-projects): _We've created projects showcasing the range of functionality available in our SDKs while testing each distribution method offered_
 
