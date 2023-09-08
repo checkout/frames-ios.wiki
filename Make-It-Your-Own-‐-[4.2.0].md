@@ -123,3 +123,5 @@ struct MyPaymentFormStyle: PaymentFormStyle {
 let style = PaymentStyle(paymentFormStyle: MyPaymentFormStyle(),
                         billingFormStyle: <#T##BillingFormStyle#>)
 ```
+
+Added new feature
